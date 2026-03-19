@@ -1,0 +1,23 @@
+/* Add this to your style.css */
+.menu-content {
+    width: 100%;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.menu-item span:last-child {
+    font-weight: 600;
+    color: var(--clay);
+}
+
+.menu-category h3 {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}

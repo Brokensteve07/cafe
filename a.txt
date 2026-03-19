@@ -1,0 +1,41 @@
+<section class="menu-category">
+            <h2 class="cat-title"><img src="https://cdn-icons-png.flaticon.com/512/924/924514.png" width="30"> Hot Coffee</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span>Espresso</span><span class="price">₹100</span></div>
+                <div class="menu-item"><span>Americano</span><span class="price">₹120</span></div>
+                <div class="menu-item"><span>Cappuccino</span><span class="price">₹150</span></div>
+                <div class="menu-item"><span>Café Mocha</span><span class="price">₹180</span></div>
+                <div class="menu-item"><span>Hot Chocolate</span><span class="price">₹180</span></div>
+            </div>
+        </section>
+
+        <section class="menu-category">
+            <h2 class="cat-title"><img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" width="30"> Pizza</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span>BBQ Chicken Pizza</span><span class="price">₹349</span></div>
+                <div class="menu-item"><span>Tandoori Chicken Pizza</span><span class="price">₹349</span></div>
+                <div class="menu-item"><span>Paneer Tikka Pizza</span><span class="price">₹349</span></div>
+                <div class="menu-item"><span>Margaret Pizza</span><span class="price">₹349</span></div>
+                <div class="menu-item featured"><span>Chef's Special (Veg/Non-Veg)</span><span class="price">₹399</span></div>
+            </div>
+        </section>
+
+        <section class="menu-category">
+            <h2 class="cat-title">Burgers & Sandwiches</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span>Continental Chicken Burger</span><span class="price">₹199</span></div>
+                <div class="menu-item"><span>Veg Club Sandwich</span><span class="price">₹219</span></div>
+                <div class="menu-item"><span>Chicken Club Sandwich</span><span class="price">₹249</span></div>
+                <div class="menu-item"><span>Paneer Tandoori Sandwich</span><span class="price">₹219</span></div>
+            </div>
+        </section>
+
+        <section class="menu-category">
+            <h2 class="cat-title">Mocktails & Shakes</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span>Sparkling Blue Mojito</span><span class="price">₹180</span></div>
+                <div class="menu-item"><span>Strawberry Mojito</span><span class="price">₹180</span></div>
+                <div class="menu-item"><span>Oreo / KitKat Shake</span><span class="price">₹199</span></div>
+                <div class="menu-item"><span>Caramel Shake</span><span class="price">₹199</span></div>
+            </div>
+        </section>
